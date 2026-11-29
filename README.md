@@ -1,4 +1,4 @@
-# worthbase-app
+# Worthbase
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,107 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-worthbase-app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://worthbase.app/
+Worthbase provides a net‑worth and portfolio tracking service that aggregates household financial data, investments, property, and debts into a single dashboard. Users can view daily‑priced valuations, set financial goals, and receive weekly email summaries. The platform integrates with Claude and ChatGPT to offer AI‑driven insights and natural‑language queries, helping households understand and manage their wealth more effectively.
+
+**Areas:** Finance · WealthManagement · PortfolioTracking · AIIntegration · HouseholdFinance
+
+## Worthbase on APIs.io
+
+Everything profiled for Worthbase is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/worthbase-app/](https://apis.io/providers/worthbase-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Worthbase API](https://apis.io/apis/worthbase-app/worthbase-api/) — Worthbase provides a net‑worth and portfolio tracking service with a developer portal for REST integration.
+- [Worthbase API](https://apis.io/apis/worthbase-app/worthbase-app-api/) — Worthbase API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Worthbase API Rules](https://apis.io/rules/worthbase-app/worthbase-app-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Worthbase Authentication](https://apis.io/security/worthbase-app/worthbase-app-authentication/)
+- [Worthbase Domain Security](https://apis.io/security/worthbase-app/worthbase-app-domain-security/)
+- [Worthbase Vulnerability Disclosure](https://apis.io/security/worthbase-app/worthbase-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Worthbase Plans Pricing](https://apis.io/plans/worthbase-app/worthbase-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://worthbase.app/)
+- [Documentation](https://worthbase.app/guides/)
+- [Getting started](https://worthbase.app/setup/)
+- [Pricing](https://worthbase.app/pricing/)
+- [Security](https://worthbase.app/security/)
+- [Terms of service](https://worthbase.app/terms/)
+- [Privacy policy](https://worthbase.app/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 46.9** — developing · rubric 0.27.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 37.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 42.9 |
+| Access clarity | 50.5 |
+
+**Agent readiness 34.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/worthbase-app/](https://apis.io/providers/worthbase-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Worthbase: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/worthbase-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
